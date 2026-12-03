@@ -9,7 +9,7 @@ El jugador consulta un objetivo de God of War en PC, lo marca como completado y 
 | Módulo | Estado | Evidencia o criterio de cierre |
 | --- | --- | --- |
 | Catálogo y guías | Prototipo local | [Contrato y comandos](src/catalogo/CONTRATO.md). La consulta por identificador devuelve el objetivo. |
-| Progreso | Pendiente | Marcar un objetivo, cerrar y recuperar la partida. |
+| Progreso | Prototipo local | [Contrato y prueba de persistencia](src/progreso/CONTRATO.md). La partida conserva la etapa y los logros por guía. |
 | Ruta | Pendiente | Recomendar un objetivo disponible según la etapa y el avance. |
 | Interfaz | Pendiente | Consultar el objetivo y registrar el avance desde la web. |
 
